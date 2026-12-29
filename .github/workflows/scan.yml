@@ -1,4 +1,4 @@
-name: BIST V2 otomatik tarama
+name: BIST V3 tarama ve sanal portfoy
 on:
   workflow_dispatch:
   schedule:
@@ -11,7 +11,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,9 +19,10 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python scan.py
+      - run: python sim.py
       - name: Kaydet
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/data.json
-          if ! git diff --cached --quiet; then git commit -m 'BIST V2 analiz guncellendi'; git pull --rebase; git push; fi
+          git add docs/data.json docs/sim.json docs/paper_state.json
+          if ! git diff --cached --quiet; then git commit -m 'BIST V3 guncellendi'; git pull --rebase; git push; fi
