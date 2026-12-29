@@ -1,12 +1,14 @@
-# BIST AI Trader V2
+# BIST AI Trader V3
 
-Bu uygulama **gercek emir gondermez**. Yahoo Finance/yfinance ucretsiz resmi olmayan ve gecikmeli olabilen fiyatlariyla gunluk kapanmis mumlarda RSI(14), MACD(12,26,9), MA20/MA50 ve izleme sinyali hesaplar. Ornek stop (%5) ve hedef (%10) emir degildir. Sanal portfoy ve backtest bu pakette henuz uygulanmamistir.
+V2 teknik tarama korunur. V3: 100.000 TL **sanal** portfoy (THYAO, ASELS, GARAN), tek-hisse geriye donuk performans testi, varsayimsal %0,1 komisyon ve %10 pozisyon limiti. RSI, MACD, MA20/50 izleme sinyalleri. **Gercek emir yoktur.**
 
 ## Mevcut GitHub deponuzu guncelleyin
-1. `scan.py`, `requirements.txt`, `README.md` dosyalarini deponun kokunde **degistirin**.
-2. `symbols.txt` dosyasini kok dizine ekleyin. Bu dosya **manuel izleme listesidir**, tam ve resmi guncel BIST 100 listesi degildir. Resmi endeks listesiyle donemsel olarak guncelleyin.
-3. `docs/index.html` ve `.github/workflows/scan.yml` dosyalarini kendi klasorlerinde degistirin. Mevcut `docs/data.json` dosyasini silmeniz gerekmez.
-4. Actions > BIST V2 otomatik tarama > Run workflow > main ile test edin. Yesil tik ve docs/data.json guncellenmesi gerekir.
-5. GitHub Pages ayariniz zaten main /docs oldugundan iPhone'daki ayni adresi kullanin. Safari'de Yenile'ye basin.
+Kokte `scan.py`, `sim.py`, `symbols.txt`, `requirements.txt`, `README.md`; `docs/index.html`; `.github/workflows/scan.yml` dosyalarini yerlestirin. `docs/data.json` dosyasini silmeyin. Actions > BIST V3 tarama ve sanal portfoy > Run workflow > main. Basariliysa `docs/sim.json` ve `docs/paper_state.json` olusur. GitHub Pages ayari `main /docs` olarak kalir.
 
-GitHub Actions hafta ici UTC 06:17-16:17 saatleri arasinda saatlik tetikleme dener; gecikebilir veya atlanabilir. Bir tarama cok sayida sembolde veri servisince kisitlanabilir. Panel herkese aciktir: gizli hesap bilgisi koymayin.
+## Onemli sinirlar
+- Ilk calistirmada sanal portfoy **100.000 TL nakitle bugun baslar**; gecmise donuk islemler sanal portfoye eklenmez. Ayrica ayri tarihsel tek-hisse testleri hesaplanir.
+- Gecmis test sinyali onceki kapanista, sanal dolum ertesi acilista; %0,1 komisyon varsayimi. Kayma, vergi, nakit temettu ve gercek emir kosullari dahil degil.
+- Stop/kar alma sinyalleri kapanis esaslidir; ani dususlerde koruma garantisi yoktur. Gercek stop emri verilmez.
+- Manuel sembol listesi resmi BIST100 listesi degildir. Yahoo Finance verileri gecikebilir veya kesilebilir.
+- Public GitHub Pages nedeniyle sanal raporlar herkese aciktir. Gercek portfoy, hesap, API anahtari koymayin.
+- GitHub Actions planli calismalari gecikebilir, atlanabilir veya durdurulabilir. Kesintisiz 7/24 garantisi yoktur.
