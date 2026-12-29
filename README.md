@@ -1,12 +1,12 @@
-# BIST AI Trader: iPhone izleme paneli
+# BIST AI Trader V2
 
-**Gercek emir gondermez.** Yalnizca ucretsiz, resmi olmayan Yahoo Finance verileriyle gunluk 20/50 ortalama kesisim sinyali uretir. Is Yatirim hesabiniza baglanmaz. Bu strateji backtest edilmemistir. Sinyaller gecikmeli olabilir; islem tavsiyesi degildir.
+Bu uygulama **gercek emir gondermez**. Yahoo Finance/yfinance ucretsiz resmi olmayan ve gecikmeli olabilen fiyatlariyla gunluk kapanmis mumlarda RSI(14), MACD(12,26,9), MA20/MA50 ve izleme sinyali hesaplar. Ornek stop (%5) ve hedef (%10) emir degildir. Sanal portfoy ve backtest bu pakette henuz uygulanmamistir.
 
-## Kurulum (GitHub hesabiyla, iPhone Safari uzerinden de yapilabilir)
-1. GitHub'da yeni **public** repository olusturun. Bu klasordeki dosyalari, `.github/workflows/scan.yml` dahil, ayni klasor yapisiyla yukleyin. Hesap bilgisi, sifre veya gercek portfoy bilgisi koymayin.
-2. Repo > **Actions** > **BIST otomatik tarama** > **Run workflow** ile ilk taramayi elle baslatin. `docs/data.json` olusmali.
-3. Repo > **Settings** > **Pages** > **Deploy from a branch** > `main` / `docs` > **Save**. Site adresiniz `https://KULLANICI.github.io/REPO/` olur.
-4. iPhone Safari'de siteyi acin, **Paylas > Ana Ekrana Ekle** secin.
-5. Tarama zamanlamasi `scan.yml` icindedir: hafta ici UTC 06:17-16:17 saatleri arasinda saatlik tetikleme (Istanbul 09:17-19:17). Borsa disi saatlerde de yeni emir yoktur. GitHub gecikebilir, calismayi atlayabilir veya etkin olmayan depoda zamanlamayi durdurabilir. **Kesintisiz 7/24 garantisi yoktur.**
+## Mevcut GitHub deponuzu guncelleyin
+1. `scan.py`, `requirements.txt`, `README.md` dosyalarini deponun kokunde **degistirin**.
+2. `symbols.txt` dosyasini kok dizine ekleyin. Bu dosya **manuel izleme listesidir**, tam ve resmi guncel BIST 100 listesi degildir. Resmi endeks listesiyle donemsel olarak guncelleyin.
+3. `docs/index.html` ve `.github/workflows/scan.yml` dosyalarini kendi klasorlerinde degistirin. Mevcut `docs/data.json` dosyasini silmeniz gerekmez.
+4. Actions > BIST V2 otomatik tarama > Run workflow > main ile test edin. Yesil tik ve docs/data.json guncellenmesi gerekir.
+5. GitHub Pages ayariniz zaten main /docs oldugundan iPhone'daki ayni adresi kullanin. Safari'de Yenile'ye basin.
 
-Not: GitHub Pages public oldugundan paneldeki sinyaller herkese aciktir. Bu nedenle sadece halka acik hisse sinyalleri yayinlanir, portfoy veya kimlik bilgileri bulunmaz.
+GitHub Actions hafta ici UTC 06:17-16:17 saatleri arasinda saatlik tetikleme dener; gecikebilir veya atlanabilir. Bir tarama cok sayida sembolde veri servisince kisitlanabilir. Panel herkese aciktir: gizli hesap bilgisi koymayin.
