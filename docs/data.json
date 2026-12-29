@@ -1,0 +1,28 @@
+{
+  "updated_utc": "2026-12-29T11:00:05.156622+00:00",
+  "source": "Yahoo Finance / yfinance (resmi olmayan, gecikmeli olabilir)",
+  "mode": "YALNIZCA SINYAL - GERCEK EMIR YOK",
+  "stocks": [
+    {
+      "symbol": "THYAO",
+      "signal": "BEKLE",
+      "reason": "20/50 gunluk ortalama kesisimi",
+      "price": 333.5,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "ASELS",
+      "signal": "BEKLE",
+      "reason": "20/50 gunluk ortalama kesisimi",
+      "price": 365.0,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "GARAN",
+      "signal": "BEKLE",
+      "reason": "20/50 gunluk ortalama kesisimi",
+      "price": 138.3,
+      "date": "2026-12-28"
+    }
+  ]
+}
