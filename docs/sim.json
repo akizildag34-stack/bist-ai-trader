@@ -1,1 +1,400 @@
-{"updated_utc": "2026-12-29T11:57:14.240386+00:00", "cash": 100000.0, "equity": 100000.0, "pnl": 0.0, "positions": {}, "trades": [], "backtests": [{"symbol": "THYAO", "return_pct": 0.69, "max_drawdown_pct": -2.06, "trade_count": 11, "from": "2025-04-03", "to": "2026-12-28", "trades": [{"date": "2025-07-22", "side": "AL", "qty": 33, "price": 294.5}, {"date": "2025-08-14", "side": "SAT", "qty": 33, "price": 322.5}, {"date": "2026-01-13", "side": "AL", "qty": 34, "price": 292.0}, {"date": "2026-02-09", "side": "SAT", "qty": 34, "price": 326.5}, {"date": "2026-02-19", "side": "AL", "qty": 30, "price": 330.5}, {"date": "2026-02-20", "side": "SAT", "qty": 30, "price": 314.5}, {"date": "2026-04-22", "side": "AL", "qty": 30, "price": 329.5}, {"date": "2026-05-04", "side": "SAT", "qty": 30, "price": 308.5}, {"date": "2026-06-29", "side": "AL", "qty": 30, "price": 330.75}, {"date": "2026-07-24", "side": "SAT", "qty": 30, "price": 312.25}, {"date": "2026-11-24", "side": "AL", "qty": 31, "price": 321.5}]}, {"symbol": "ASELS", "return_pct": 6.32, "max_drawdown_pct": -2.2, "trade_count": 27, "from": "2025-04-03", "to": "2026-12-28", "trades": [{"date": "2025-07-24", "side": "SAT", "qty": 62, "price": 180.6}, {"date": "2025-08-06", "side": "AL", "qty": 55, "price": 186.0}, {"date": "2025-08-13", "side": "SAT", "qty": 55, "price": 172.0}, {"date": "2025-09-17", "side": "AL", "qty": 52, "price": 195.2}, {"date": "2025-09-25", "side": "SAT", "qty": 52, "price": 219.0}, {"date": "2025-10-06", "side": "AL", "qty": 47, "price": 216.2}, {"date": "2025-10-17", "side": "SAT", "qty": 47, "price": 204.0}, {"date": "2025-12-23", "side": "AL", "qty": 48, "price": 212.6}, {"date": "2026-01-06", "side": "SAT", "qty": 48, "price": 240.0}, {"date": "2026-01-22", "side": "AL", "qty": 35, "price": 295.0}, {"date": "2026-03-03", "side": "SAT", "qty": 35, "price": 344.25}, {"date": "2026-03-04", "side": "AL", "qty": 32, "price": 322.0}, {"date": "2026-04-09", "side": "SAT", "qty": 32, "price": 362.25}, {"date": "2026-04-10", "side": "AL", "qty": 28, "price": 377.0}, {"date": "2026-04-14", "side": "SAT", "qty": 28, "price": 415.75}, {"date": "2026-04-21", "side": "AL", "qty": 26, "price": 409.0}, {"date": "2026-05-22", "side": "SAT", "qty": 26, "price": 370.5}, {"date": "2026-08-27", "side": "AL", "qty": 26, "price": 400.0}, {"date": "2026-09-15", "side": "SAT", "qty": 26, "price": 375.5}, {"date": "2026-12-24", "side": "AL", "qty": 29, "price": 361.0}]}, {"symbol": "GARAN", "return_pct": -1.4, "max_drawdown_pct": -4.65, "trade_count": 23, "from": "2025-04-03", "to": "2026-12-28", "trades": [{"date": "2025-08-05", "side": "SAT", "qty": 74, "price": 151.3}, {"date": "2025-08-06", "side": "AL", "qty": 68, "price": 150.7}, {"date": "2025-08-18", "side": "SAT", "qty": 68, "price": 142.7}, {"date": "2025-09-17", "side": "AL", "qty": 68, "price": 149.6}, {"date": "2025-09-29", "side": "SAT", "qty": 68, "price": 138.2}, {"date": "2025-12-01", "side": "AL", "qty": 73, "price": 138.7}, {"date": "2026-01-30", "side": "SAT", "qty": 73, "price": 157.6}, {"date": "2026-02-02", "side": "AL", "qty": 66, "price": 155.0}, {"date": "2026-03-03", "side": "SAT", "qty": 66, "price": 145.8}, {"date": "2026-05-12", "side": "AL", "qty": 74, "price": 137.7}, {"date": "2026-05-18", "side": "SAT", "qty": 74, "price": 128.7}, {"date": "2026-06-29", "side": "AL", "qty": 73, "price": 138.4}, {"date": "2026-07-09", "side": "SAT", "qty": 73, "price": 131.3}, {"date": "2026-09-03", "side": "AL", "qty": 76, "price": 132.5}, {"date": "2026-09-17", "side": "SAT", "qty": 76, "price": 120.9}, {"date": "2026-09-24", "side": "AL", "qty": 74, "price": 133.5}, {"date": "2026-10-01", "side": "SAT", "qty": 74, "price": 124.5}, {"date": "2026-11-09", "side": "AL", "qty": 68, "price": 145.0}, {"date": "2026-12-08", "side": "SAT", "qty": 68, "price": 137.5}, {"date": "2026-12-22", "side": "AL", "qty": 70, "price": 140.9}]}], "errors": [], "mode": "SANAL PORTFOY; GERCEK EMIR YOK"}
+{
+  "updated_utc": "2026-12-29T12:02:56.498884+00:00",
+  "cash": 100000.0,
+  "equity": 100000.0,
+  "pnl": 0.0,
+  "positions": {},
+  "trades": [],
+  "backtests": [
+    {
+      "symbol": "THYAO",
+      "return_pct": 0.69,
+      "buyhold_pct": 0.89,
+      "max_drawdown_pct": -2.06,
+      "trade_count": 11,
+      "closed_count": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_rate_pct": 40.0,
+      "realized_pnl": 332.83,
+      "first_half_pct": 2.06,
+      "second_half_pct": -1.33,
+      "from": "2025-04-03",
+      "to": "2026-12-28",
+      "trades": [
+        {
+          "date": "2025-07-22",
+          "side": "AL",
+          "qty": 33,
+          "price": 294.5
+        },
+        {
+          "date": "2025-08-14",
+          "side": "SAT",
+          "qty": 33,
+          "price": 322.5,
+          "realized_pnl": 903.64
+        },
+        {
+          "date": "2026-01-13",
+          "side": "AL",
+          "qty": 34,
+          "price": 292.0
+        },
+        {
+          "date": "2026-02-09",
+          "side": "SAT",
+          "qty": 34,
+          "price": 326.5,
+          "realized_pnl": 1151.97
+        },
+        {
+          "date": "2026-02-19",
+          "side": "AL",
+          "qty": 30,
+          "price": 330.5
+        },
+        {
+          "date": "2026-02-20",
+          "side": "SAT",
+          "qty": 30,
+          "price": 314.5,
+          "realized_pnl": -499.35
+        },
+        {
+          "date": "2026-04-22",
+          "side": "AL",
+          "qty": 30,
+          "price": 329.5
+        },
+        {
+          "date": "2026-05-04",
+          "side": "SAT",
+          "qty": 30,
+          "price": 308.5,
+          "realized_pnl": -649.14
+        },
+        {
+          "date": "2026-06-29",
+          "side": "AL",
+          "qty": 30,
+          "price": 330.75
+        },
+        {
+          "date": "2026-07-24",
+          "side": "SAT",
+          "qty": 30,
+          "price": 312.25,
+          "realized_pnl": -574.29
+        },
+        {
+          "date": "2026-11-24",
+          "side": "AL",
+          "qty": 31,
+          "price": 321.5
+        }
+      ],
+      "method": "Sinyal onceki kapanis, islem ertesi acilis; kayma/vergiler yok"
+    },
+    {
+      "symbol": "ASELS",
+      "return_pct": 6.18,
+      "buyhold_pct": 20.72,
+      "max_drawdown_pct": -2.04,
+      "trade_count": 27,
+      "closed_count": 13,
+      "wins": 8,
+      "losses": 5,
+      "win_rate_pct": 61.5,
+      "realized_pnl": 6084.7,
+      "first_half_pct": 4.02,
+      "second_half_pct": 2.08,
+      "from": "2025-04-03",
+      "to": "2026-12-28",
+      "trades": [
+        {
+          "date": "2025-07-24",
+          "side": "SAT",
+          "qty": 61,
+          "price": 180.6,
+          "realized_pnl": 1083.17
+        },
+        {
+          "date": "2025-08-06",
+          "side": "AL",
+          "qty": 53,
+          "price": 186.0
+        },
+        {
+          "date": "2025-08-13",
+          "side": "SAT",
+          "qty": 53,
+          "price": 172.0,
+          "realized_pnl": -760.97
+        },
+        {
+          "date": "2025-09-17",
+          "side": "AL",
+          "qty": 51,
+          "price": 195.2
+        },
+        {
+          "date": "2025-09-25",
+          "side": "SAT",
+          "qty": 51,
+          "price": 219.0,
+          "realized_pnl": 1192.68
+        },
+        {
+          "date": "2025-10-06",
+          "side": "AL",
+          "qty": 46,
+          "price": 216.2
+        },
+        {
+          "date": "2025-10-17",
+          "side": "SAT",
+          "qty": 46,
+          "price": 204.0,
+          "realized_pnl": -580.53
+        },
+        {
+          "date": "2025-12-23",
+          "side": "AL",
+          "qty": 46,
+          "price": 212.6
+        },
+        {
+          "date": "2026-01-06",
+          "side": "SAT",
+          "qty": 46,
+          "price": 240.0,
+          "realized_pnl": 1239.58
+        },
+        {
+          "date": "2026-01-22",
+          "side": "AL",
+          "qty": 33,
+          "price": 295.0
+        },
+        {
+          "date": "2026-03-03",
+          "side": "SAT",
+          "qty": 33,
+          "price": 344.25,
+          "realized_pnl": 1604.15
+        },
+        {
+          "date": "2026-03-04",
+          "side": "AL",
+          "qty": 31,
+          "price": 322.0
+        },
+        {
+          "date": "2026-04-09",
+          "side": "SAT",
+          "qty": 31,
+          "price": 362.25,
+          "realized_pnl": 1226.54
+        },
+        {
+          "date": "2026-04-10",
+          "side": "AL",
+          "qty": 26,
+          "price": 377.0
+        },
+        {
+          "date": "2026-04-14",
+          "side": "SAT",
+          "qty": 26,
+          "price": 415.75,
+          "realized_pnl": 986.89
+        },
+        {
+          "date": "2026-04-21",
+          "side": "AL",
+          "qty": 24,
+          "price": 409.0
+        },
+        {
+          "date": "2026-05-22",
+          "side": "SAT",
+          "qty": 24,
+          "price": 370.5,
+          "realized_pnl": -942.71
+        },
+        {
+          "date": "2026-08-27",
+          "side": "AL",
+          "qty": 24,
+          "price": 400.0
+        },
+        {
+          "date": "2026-09-15",
+          "side": "SAT",
+          "qty": 24,
+          "price": 375.5,
+          "realized_pnl": -606.61
+        },
+        {
+          "date": "2026-12-24",
+          "side": "AL",
+          "qty": 27,
+          "price": 361.0
+        }
+      ],
+      "method": "Sinyal onceki kapanis, islem ertesi acilis; kayma/vergiler yok"
+    },
+    {
+      "symbol": "GARAN",
+      "return_pct": -1.35,
+      "buyhold_pct": 1.78,
+      "max_drawdown_pct": -4.58,
+      "trade_count": 23,
+      "closed_count": 11,
+      "wins": 3,
+      "losses": 8,
+      "win_rate_pct": 27.3,
+      "realized_pnl": -1158.34,
+      "first_half_pct": 3.27,
+      "second_half_pct": -4.48,
+      "from": "2025-04-03",
+      "to": "2026-12-28",
+      "trades": [
+        {
+          "date": "2025-08-05",
+          "side": "SAT",
+          "qty": 72,
+          "price": 151.3,
+          "realized_pnl": 994.43
+        },
+        {
+          "date": "2025-08-06",
+          "side": "AL",
+          "qty": 66,
+          "price": 150.7
+        },
+        {
+          "date": "2025-08-18",
+          "side": "SAT",
+          "qty": 66,
+          "price": 142.7,
+          "realized_pnl": -547.36
+        },
+        {
+          "date": "2025-09-17",
+          "side": "AL",
+          "qty": 66,
+          "price": 149.6
+        },
+        {
+          "date": "2025-09-29",
+          "side": "SAT",
+          "qty": 66,
+          "price": 138.2,
+          "realized_pnl": -771.4
+        },
+        {
+          "date": "2025-12-01",
+          "side": "AL",
+          "qty": 72,
+          "price": 138.7
+        },
+        {
+          "date": "2026-01-30",
+          "side": "SAT",
+          "qty": 72,
+          "price": 157.6,
+          "realized_pnl": 1339.47
+        },
+        {
+          "date": "2026-02-02",
+          "side": "AL",
+          "qty": 64,
+          "price": 155.0
+        },
+        {
+          "date": "2026-03-03",
+          "side": "SAT",
+          "qty": 64,
+          "price": 145.8,
+          "realized_pnl": -608.05
+        },
+        {
+          "date": "2026-05-12",
+          "side": "AL",
+          "qty": 72,
+          "price": 137.7
+        },
+        {
+          "date": "2026-05-18",
+          "side": "SAT",
+          "qty": 72,
+          "price": 128.7,
+          "realized_pnl": -667.18
+        },
+        {
+          "date": "2026-06-29",
+          "side": "AL",
+          "qty": 72,
+          "price": 138.4
+        },
+        {
+          "date": "2026-07-09",
+          "side": "SAT",
+          "qty": 72,
+          "price": 131.3,
+          "realized_pnl": -530.62
+        },
+        {
+          "date": "2026-09-03",
+          "side": "AL",
+          "qty": 75,
+          "price": 132.5
+        },
+        {
+          "date": "2026-09-17",
+          "side": "SAT",
+          "qty": 75,
+          "price": 120.9,
+          "realized_pnl": -889.0
+        },
+        {
+          "date": "2026-09-24",
+          "side": "AL",
+          "qty": 74,
+          "price": 133.5
+        },
+        {
+          "date": "2026-10-01",
+          "side": "SAT",
+          "qty": 74,
+          "price": 124.5,
+          "realized_pnl": -685.09
+        },
+        {
+          "date": "2026-11-09",
+          "side": "AL",
+          "qty": 68,
+          "price": 145.0
+        },
+        {
+          "date": "2026-12-08",
+          "side": "SAT",
+          "qty": 68,
+          "price": 137.5,
+          "realized_pnl": -529.21
+        },
+        {
+          "date": "2026-12-22",
+          "side": "AL",
+          "qty": 70,
+          "price": 140.9
+        }
+      ],
+      "method": "Sinyal onceki kapanis, islem ertesi acilis; kayma/vergiler yok"
+    }
+  ],
+  "errors": [],
+  "mode": "SADECE SANAL, GERCEK EMIR YOK"
+}
