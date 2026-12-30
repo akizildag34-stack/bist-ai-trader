@@ -1,15 +1,28 @@
 {
-  "updated_utc": "2026-12-30T07:26:01.048025+00:00",
-  "cash": 100000.0,
-  "equity": 100000.0,
-  "pnl": 0.0,
-  "positions": {},
-  "trades": [],
+  "updated_utc": "2026-12-30T09:02:31.828139+00:00",
+  "cash": 90094.6,
+  "equity": 100827.1,
+  "pnl": 827.1,
+  "positions": {
+    "ASELS": {
+      "qty": 27,
+      "entry": 366.5
+    }
+  },
+  "trades": [
+    {
+      "date": "2026-12-29",
+      "symbol": "ASELS",
+      "side": "AL",
+      "qty": 27,
+      "price": 366.5
+    }
+  ],
   "backtests": [
     {
       "symbol": "THYAO",
-      "return_pct": 0.69,
-      "buyhold_pct": 0.89,
+      "return_pct": 0.77,
+      "buyhold_pct": 0.97,
       "max_drawdown_pct": -2.06,
       "trade_count": 11,
       "closed_count": 5,
@@ -18,9 +31,9 @@
       "win_rate_pct": 40.0,
       "realized_pnl": 332.83,
       "first_half_pct": 2.06,
-      "second_half_pct": -1.33,
+      "second_half_pct": -1.26,
       "from": "2025-04-03",
-      "to": "2026-12-28",
+      "to": "2026-12-29",
       "trades": [
         {
           "date": "2025-07-22",
@@ -98,8 +111,8 @@
     },
     {
       "symbol": "ASELS",
-      "return_pct": 6.18,
-      "buyhold_pct": 20.72,
+      "return_pct": 7.06,
+      "buyhold_pct": 23.45,
       "max_drawdown_pct": -2.04,
       "trade_count": 27,
       "closed_count": 13,
@@ -108,9 +121,9 @@
       "win_rate_pct": 61.5,
       "realized_pnl": 6084.7,
       "first_half_pct": 4.02,
-      "second_half_pct": 2.08,
+      "second_half_pct": 2.92,
       "from": "2025-04-03",
-      "to": "2026-12-28",
+      "to": "2026-12-29",
       "trades": [
         {
           "date": "2025-07-24",
@@ -247,8 +260,8 @@
     },
     {
       "symbol": "GARAN",
-      "return_pct": -1.35,
-      "buyhold_pct": 1.78,
+      "return_pct": -1.01,
+      "buyhold_pct": 2.18,
       "max_drawdown_pct": -4.58,
       "trade_count": 23,
       "closed_count": 11,
@@ -257,9 +270,9 @@
       "win_rate_pct": 27.3,
       "realized_pnl": -1158.34,
       "first_half_pct": 3.27,
-      "second_half_pct": -4.48,
+      "second_half_pct": -4.15,
       "from": "2025-04-03",
-      "to": "2026-12-28",
+      "to": "2026-12-29",
       "trades": [
         {
           "date": "2025-08-05",

@@ -1,10 +1,23 @@
 {
-  "cash": 100000.0,
-  "positions": {},
-  "last_date": {
-    "THYAO": "2026-12-28",
-    "ASELS": "2026-12-28",
-    "GARAN": "2026-12-28"
+  "cash": 90094.6045,
+  "positions": {
+    "ASELS": {
+      "qty": 27,
+      "entry": 366.5
+    }
   },
-  "trades": []
+  "last_date": {
+    "THYAO": "2026-12-29",
+    "ASELS": "2026-12-29",
+    "GARAN": "2026-12-29"
+  },
+  "trades": [
+    {
+      "date": "2026-12-29",
+      "symbol": "ASELS",
+      "side": "AL",
+      "qty": 27,
+      "price": 366.5
+    }
+  ]
 }
