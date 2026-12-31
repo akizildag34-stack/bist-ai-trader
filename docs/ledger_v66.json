@@ -1,0 +1,41 @@
+{
+  "updated_utc": "2026-12-31T14:24:35.955446+00:00",
+  "mode": "RAPOR - ISLEM YOK",
+  "status": "OK",
+  "warnings": [],
+  "trades": [
+    {
+      "id": "paper-0",
+      "date": "2026-12-29",
+      "symbol": "ASELS",
+      "side": "AL",
+      "qty": 27.0,
+      "price": 366.5,
+      "fee": 0.0,
+      "source": "paper_state"
+    },
+    {
+      "id": "V65-ASELS-2-LOT-TEST",
+      "date": "2026-12-31T14:15:14.397356+00:00",
+      "symbol": "ASELS",
+      "side": "SANAL_SAT",
+      "qty": 2.0,
+      "price": 394.75,
+      "fee": 0.79,
+      "source": "v65_trades"
+    }
+  ],
+  "positions": {
+    "ASELS": {
+      "qty": 25.0,
+      "average_cost": 366.5,
+      "market_value_tl": 9868.75,
+      "unrealized_pnl_tl": 706.25
+    }
+  },
+  "realized_pnl_tl": 55.71,
+  "unrealized_pnl_tl": 706.25,
+  "reconciled": true,
+  "cash_tl": 90883.31,
+  "equity_tl": 100826.31
+}
