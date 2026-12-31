@@ -1,9 +1,12 @@
 {
-  "updated_utc": "2026-12-31T07:03:22.250426+00:00",
-  "status": "ACIK",
-  "reasons": [],
-  "equity": 99990.1,
-  "exposure": 9895.5,
-  "checks": "Tarama tazeligi, veri kapsami, sanal bakiye, pozisyon siniri, gunluk kayip, zirveden dusus, manuel STOP",
-  "scope": "Sadece sim.py calistirma kapisi; gercek emir veya borsa acikligi kontrolu degil"
+  "updated_utc": "2026-12-31T07:14:35.094311+00:00",
+  "status": "DURDURULDU",
+  "reasons": [
+    "ASELS agirligi %10,5 ustunde"
+  ],
+  "equity": 100827.1,
+  "cash": 90094.6,
+  "exposure": 10732.5,
+  "valuation_source": "docs/sim.json (risk ve portfoy ekrani ayni toplam degeri kullanir)",
+  "scope": "Yalnizca sanal sim.py calistirma kapisi; gercek emir yok"
 }
