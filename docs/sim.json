@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T16:59:34.650299+00:00",
+  "updated_utc": "2026-12-31T06:45:35.465900+00:00",
   "cash": 90094.6,
   "equity": 100827.1,
   "pnl": 827.1,
@@ -22,7 +22,7 @@
     {
       "symbol": "THYAO",
       "return_pct": 0.77,
-      "buyhold_pct": 0.97,
+      "buyhold_pct": 0.96,
       "max_drawdown_pct": -2.06,
       "trade_count": 11,
       "closed_count": 5,
@@ -32,7 +32,7 @@
       "realized_pnl": 332.83,
       "first_half_pct": 2.06,
       "second_half_pct": -1.26,
-      "from": "2025-04-03",
+      "from": "2025-04-04",
       "to": "2026-12-29",
       "trades": [
         {
@@ -112,7 +112,7 @@
     {
       "symbol": "ASELS",
       "return_pct": 7.06,
-      "buyhold_pct": 23.45,
+      "buyhold_pct": 23.81,
       "max_drawdown_pct": -2.04,
       "trade_count": 27,
       "closed_count": 13,
@@ -120,9 +120,9 @@
       "losses": 5,
       "win_rate_pct": 61.5,
       "realized_pnl": 6084.7,
-      "first_half_pct": 4.02,
-      "second_half_pct": 2.92,
-      "from": "2025-04-03",
+      "first_half_pct": 4.05,
+      "second_half_pct": 2.9,
+      "from": "2025-04-04",
       "to": "2026-12-29",
       "trades": [
         {
@@ -261,7 +261,7 @@
     {
       "symbol": "GARAN",
       "return_pct": -1.01,
-      "buyhold_pct": 2.18,
+      "buyhold_pct": 2.55,
       "max_drawdown_pct": -4.58,
       "trade_count": 23,
       "closed_count": 11,
@@ -269,9 +269,9 @@
       "losses": 8,
       "win_rate_pct": 27.3,
       "realized_pnl": -1158.34,
-      "first_half_pct": 3.27,
-      "second_half_pct": -4.15,
-      "from": "2025-04-03",
+      "first_half_pct": 3.11,
+      "second_half_pct": -4.0,
+      "from": "2025-04-04",
       "to": "2026-12-29",
       "trades": [
         {

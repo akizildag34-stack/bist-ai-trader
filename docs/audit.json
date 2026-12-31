@@ -1,0 +1,102 @@
+{
+  "updated_utc": "2026-12-31T06:45:36.852237+00:00",
+  "market_filter": "XU100.IS onceki kapanis > son 50 kapanis ortalamasi; eksik veri durumunda yeni AL engellenir",
+  "mode": "GECMIS TEST / SANAL / GERCEK EMIR YOK",
+  "reports": [
+    {
+      "symbol": "THYAO",
+      "first": {
+        "return_pct": 2.06,
+        "max_drawdown_pct": -0.47,
+        "closed_trades": 2,
+        "wins": 2,
+        "losses": 0,
+        "avg_win_tl": 1027.81,
+        "avg_loss_tl": null,
+        "blocked_buys": 0
+      },
+      "second": {
+        "return_pct": -1.72,
+        "max_drawdown_pct": -1.72,
+        "closed_trades": 3,
+        "wins": 0,
+        "losses": 3,
+        "avg_win_tl": null,
+        "avg_loss_tl": -571.76,
+        "blocked_buys": 16
+      },
+      "first_dates": [
+        "2025-04-04",
+        "2026-02-13"
+      ],
+      "second_dates": [
+        "2026-02-16",
+        "2026-12-29"
+      ]
+    },
+    {
+      "symbol": "ASELS",
+      "first": {
+        "return_pct": 3.57,
+        "max_drawdown_pct": -1.21,
+        "closed_trades": 6,
+        "wins": 4,
+        "losses": 2,
+        "avg_win_tl": 1159.94,
+        "avg_loss_tl": -649.34,
+        "blocked_buys": 12
+      },
+      "second": {
+        "return_pct": -1.77,
+        "max_drawdown_pct": -2.19,
+        "closed_trades": 5,
+        "wins": 1,
+        "losses": 4,
+        "avg_win_tl": 1211.87,
+        "avg_loss_tl": -745.38,
+        "blocked_buys": 5
+      },
+      "first_dates": [
+        "2025-04-04",
+        "2026-02-13"
+      ],
+      "second_dates": [
+        "2026-02-16",
+        "2026-12-29"
+      ]
+    },
+    {
+      "symbol": "GARAN",
+      "first": {
+        "return_pct": 3.11,
+        "max_drawdown_pct": -1.43,
+        "closed_trades": 5,
+        "wins": 3,
+        "losses": 2,
+        "avg_win_tl": 1356.52,
+        "avg_loss_tl": -659.38,
+        "blocked_buys": 0
+      },
+      "second": {
+        "return_pct": -2.62,
+        "max_drawdown_pct": -2.74,
+        "closed_trades": 3,
+        "wins": 0,
+        "losses": 3,
+        "avg_win_tl": null,
+        "avg_loss_tl": -873.52,
+        "blocked_buys": 14
+      },
+      "first_dates": [
+        "2025-04-04",
+        "2026-02-13"
+      ],
+      "second_dates": [
+        "2026-02-16",
+        "2026-12-29"
+      ]
+    }
+  ],
+  "errors": [],
+  "disclaimer": "Iki bolum kronolojik olsa da kurallar daha onceki sonuclardan etkilenmistir; bagimsiz ileriye donuk dogrulama degildir."
+}
