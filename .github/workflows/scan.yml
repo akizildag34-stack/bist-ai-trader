@@ -1,4 +1,4 @@
-name: BIST V6.2 sanal islem korumasi
+name: BIST V6.3 pozisyon yonetimi
 on:
   workflow_dispatch:
   schedule:
@@ -22,9 +22,10 @@ jobs:
       - name: Risk on kontrol
         id: risk
         run: python risk.py
-      - name: Sanal portfoy
-        if: steps.risk.outputs.allowed == 'true'
-        run: python guarded_sim.py
+      - name: Kontrollu sanal portfoy
+        env:
+          RISK_ALLOWED: ${{ steps.risk.outputs.allowed }}
+        run: python guarded_sim_v63.py
       - name: Risk son kontrol
         run: python risk.py
       - name: Tarihsel denetim
@@ -33,5 +34,5 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/data.json docs/health.json docs/risk_state.json docs/sim.json docs/paper_state.json docs/audit.json
-          if ! git diff --cached --quiet; then git commit -m 'V6.2 risk kontrolu'; git pull --rebase; git push; fi
+          git add docs/data.json docs/health.json docs/risk_state.json docs/sim.json docs/paper_state.json docs/audit.json docs/trade_guard.json
+          if ! git diff --cached --quiet; then git commit -m 'V6.3 sanal pozisyon korumasi'; git pull --rebase; git push; fi
