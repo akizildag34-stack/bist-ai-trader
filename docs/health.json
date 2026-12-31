@@ -1,0 +1,9 @@
+{
+  "updated_utc": "2026-12-31T07:03:22.250426+00:00",
+  "status": "ACIK",
+  "reasons": [],
+  "equity": 99990.1,
+  "exposure": 9895.5,
+  "checks": "Tarama tazeligi, veri kapsami, sanal bakiye, pozisyon siniri, gunluk kayip, zirveden dusus, manuel STOP",
+  "scope": "Sadece sim.py calistirma kapisi; gercek emir veya borsa acikligi kontrolu degil"
+}
