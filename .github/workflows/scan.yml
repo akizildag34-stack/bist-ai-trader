@@ -1,4 +1,4 @@
-name: BIST V6.3 pozisyon yonetimi
+name: BIST V6.4 sanal risk azaltma onerisi
 on:
   workflow_dispatch:
   schedule:
@@ -28,11 +28,13 @@ jobs:
         run: python guarded_sim_v63.py
       - name: Risk son kontrol
         run: python risk.py
+      - name: V6.4 azaltma onerisi
+        run: python rebalance_v64.py
       - name: Tarihsel denetim
         run: python audit.py
       - name: Raporlari kaydet
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/data.json docs/health.json docs/risk_state.json docs/sim.json docs/paper_state.json docs/audit.json docs/trade_guard.json
-          if ! git diff --cached --quiet; then git commit -m 'V6.3 sanal pozisyon korumasi'; git pull --rebase; git push; fi
+          git add docs/data.json docs/health.json docs/risk_state.json docs/sim.json docs/paper_state.json docs/audit.json docs/trade_guard.json docs/rebalance_v64.json
+          if ! git diff --cached --quiet; then git commit -m 'V6.4 sanal azaltma onerisi'; git pull --rebase; git push; fi
