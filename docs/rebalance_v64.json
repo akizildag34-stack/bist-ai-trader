@@ -1,0 +1,21 @@
+{
+  "updated_utc": "2026-12-31T14:06:35.940790+00:00",
+  "mode": "ONERI - ISLEM YOK",
+  "status": "ONERI_HAZIR",
+  "proposals": [
+    {
+      "symbol": "ASELS",
+      "current_qty": 27.0,
+      "current_weight_pct": 10.571,
+      "target_weight_pct": 10.0,
+      "suggested_sell_qty": 2,
+      "price_reference": 394.75,
+      "estimated_gross_tl": 789.5,
+      "estimated_commission_tl": 0.79,
+      "estimated_net_tl": 788.71,
+      "note": "Yalnizca sanal teklif; emir gonderilmedi"
+    }
+  ],
+  "warnings": [],
+  "commission_rate": 0.001
+}
