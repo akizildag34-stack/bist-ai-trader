@@ -1,0 +1,15 @@
+{
+  "trades": [
+    {
+      "id": "V65-ASELS-2-LOT-TEST",
+      "symbol": "ASELS",
+      "side": "SANAL_SAT",
+      "qty": 2,
+      "price": 394.75,
+      "gross": 789.5,
+      "fee": 0.79,
+      "net": 788.71,
+      "time_utc": "2026-12-31T14:15:14.397356+00:00"
+    }
+  ]
+}

@@ -1,12 +1,10 @@
 {
-  "updated_utc": "2026-12-31T14:11:20.939858+00:00",
-  "status": "DURDURULDU",
-  "reasons": [
-    "ASELS agirligi %10,5 ustunde"
-  ],
-  "equity": 100827.1,
-  "cash": 90094.6,
-  "exposure": 10732.5,
+  "updated_utc": "2026-12-31T14:15:14.437410+00:00",
+  "status": "ACIK",
+  "reasons": [],
+  "equity": 100826.31,
+  "cash": 90883.31,
+  "exposure": 9943.0,
   "valuation_source": "docs/sim.json (risk ve portfoy ekrani ayni toplam degeri kullanir)",
   "scope": "Yalnizca sanal sim.py calistirma kapisi; gercek emir yok"
 }
