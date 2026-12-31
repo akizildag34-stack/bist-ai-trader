@@ -1,0 +1,27 @@
+{
+  "updated_utc": "2026-12-31T14:33:41.921838+00:00",
+  "mode": "SADECE DENETIM",
+  "status": "INCELE",
+  "initial_capital_tl": 100000.0,
+  "warnings": [
+    "Islem defterindeki nakit akisi ile mevcut nakit uyusmuyor; eksik kayit veya baslangic farki olabilir.",
+    "Toplam kar ile gerceklesmis+gerceklesmemis kar uyusmuyor. Otomatik duzeltme yapilmadi.",
+    "En az bir mutabakat kontrolu basarisiz."
+  ],
+  "checks": {
+    "cash_match": true,
+    "positions_match": true,
+    "market_value_match": true,
+    "ledger_reconciled": true,
+    "pnl_bridge_match": false
+  },
+  "cash_tl": 90883.31,
+  "equity_tl": 100826.31,
+  "total_pnl_tl": 826.31,
+  "realized_pnl_tl": 55.71,
+  "unrealized_pnl_tl": 706.25,
+  "ledger_explained_pnl_tl": 761.96,
+  "unexplained_difference_tl": 64.35,
+  "expected_cash_from_recorded_trades_tl": 90893.21,
+  "cash_flow_gap_tl": -9.9
+}
