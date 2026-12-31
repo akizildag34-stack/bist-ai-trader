@@ -1,4 +1,4 @@
-name: BIST V3 tarama ve sanal portfoy
+name: BIST V5 tarama ve risk denetimi
 on:
   workflow_dispatch:
   schedule:
@@ -11,7 +11,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,9 +20,10 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python scan.py
       - run: python sim.py
-      - name: Kaydet
+      - run: python audit.py
+      - name: Raporlari kaydet
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/data.json docs/sim.json docs/paper_state.json
-          if ! git diff --cached --quiet; then git commit -m 'BIST V3 guncellendi'; git pull --rebase; git push; fi
+          git add docs/data.json docs/sim.json docs/paper_state.json docs/audit.json
+          if ! git diff --cached --quiet; then git commit -m 'BIST V5 risk denetimi'; git pull --rebase; git push; fi
