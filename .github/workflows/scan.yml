@@ -1,4 +1,4 @@
-name: BIST V6 risk ve sistem sagligi
+name: BIST V6.1 risk mutabakati
 on:
   workflow_dispatch:
   schedule:
@@ -19,12 +19,14 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python scan.py
-      - name: Risk kapisi
+      - name: Risk on kontrol
         id: risk
         run: python risk.py
       - name: Sanal portfoy
         if: steps.risk.outputs.allowed == 'true'
         run: python sim.py
+      - name: Risk son kontrol
+        run: python risk.py
       - name: Tarihsel denetim
         run: python audit.py
       - name: Raporlari kaydet
@@ -32,4 +34,4 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs/data.json docs/health.json docs/risk_state.json docs/sim.json docs/paper_state.json docs/audit.json
-          if ! git diff --cached --quiet; then git commit -m 'V6 risk ve saglik raporu'; git pull --rebase; git push; fi
+          if ! git diff --cached --quiet; then git commit -m 'V6.1 portfoy mutabakati'; git pull --rebase; git push; fi
