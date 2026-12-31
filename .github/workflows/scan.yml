@@ -1,8 +1,6 @@
-name: BIST V6.4 sanal risk azaltma onerisi
+name: BIST V6.5 sanal azaltma testi
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 6-16 * * 1-5'
 permissions:
   contents: write
 concurrency:
@@ -19,22 +17,18 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python scan.py
-      - name: Risk on kontrol
-        id: risk
-        run: python risk.py
-      - name: Kontrollu sanal portfoy
-        env:
-          RISK_ALLOWED: ${{ steps.risk.outputs.allowed }}
-        run: python guarded_sim_v63.py
-      - name: Risk son kontrol
-        run: python risk.py
       - name: V6.4 azaltma onerisi
         run: python rebalance_v64.py
+      - name: V6.5 tek sanal test
+        run: python test_reduce_v65.py
+      - name: Risk kontrol
+        run: python risk.py
       - name: Tarihsel denetim
         run: python audit.py
       - name: Raporlari kaydet
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/data.json docs/health.json docs/risk_state.json docs/sim.json docs/paper_state.json docs/audit.json docs/trade_guard.json docs/rebalance_v64.json
-          if ! git diff --cached --quiet; then git commit -m 'V6.4 sanal azaltma onerisi'; git pull --rebase; git push; fi
+          git add docs/data.json docs/health.json docs/risk_state.json docs/sim.json docs/paper_state.json docs/audit.json docs/rebalance_v64.json docs/v65_result.json
+          if test -f docs/v65_trades.json; then git add docs/v65_trades.json; fi
+          if ! git diff --cached --quiet; then git commit -m 'V6.5 tek sanal azaltma testi'; git pull --rebase; git push; fi
