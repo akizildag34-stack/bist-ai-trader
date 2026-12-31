@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31T09:00:54.612553+00:00",
+  "updated_utc": "2026-12-31T10:00:14.110839+00:00",
   "market_filter": "XU100.IS onceki kapanis > son 50 kapanis ortalamasi; eksik veri durumunda yeni AL engellenir",
   "mode": "GECMIS TEST / SANAL / GERCEK EMIR YOK",
   "reports": [
