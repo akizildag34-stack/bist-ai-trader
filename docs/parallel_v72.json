@@ -1,0 +1,26 @@
+{
+  "mode": "PARALEL GOZLEM - SANAL ISLEM YOK",
+  "updated_utc": "2027-01-01T08:29:36.051606+00:00",
+  "status": "INCELE",
+  "warnings": [
+    "En az bir paralel muhasebe kontrolu basarisiz; eski sistemi degistirmeyin."
+  ],
+  "checks": {
+    "cash_match": true,
+    "equity_match": false,
+    "position_symbols_match": true,
+    "ledger_reconciled": true,
+    "profit_bridge_match": false
+  },
+  "legacy": {
+    "cash_tl": "90883.31",
+    "equity_tl": "100826.31"
+  },
+  "shadow": {
+    "cash_tl": "90883.31",
+    "equity_tl": "100752.06",
+    "recorded_realized_tl": "55.71",
+    "recorded_unrealized_tl": "706.25",
+    "unexplained_profit_gap_tl": "64.35"
+  }
+}
