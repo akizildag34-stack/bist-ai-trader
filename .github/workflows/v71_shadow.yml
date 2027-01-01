@@ -1,0 +1,20 @@
+name: BIST V7.1 muhasebe motoru testi
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python engine_v71.py
+      - name: Raporu kaydet
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/v71_shadow.json
+          if ! git diff --cached --quiet; then git commit -m 'V7.1 shadow muhasebe testi'; git pull --rebase; git push; fi
