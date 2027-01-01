@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31T14:15:16.009026+00:00",
+  "updated_utc": "2027-01-01T08:47:18.231477+00:00",
   "market_filter": "XU100.IS onceki kapanis > son 50 kapanis ortalamasi; eksik veri durumunda yeni AL engellenir",
   "mode": "GECMIS TEST / SANAL / GERCEK EMIR YOK",
   "reports": [
@@ -27,17 +27,17 @@
       },
       "first_dates": [
         "2025-04-04",
-        "2026-02-13"
+        "2026-02-16"
       ],
       "second_dates": [
-        "2026-02-16",
-        "2026-12-30"
+        "2026-02-17",
+        "2026-12-31"
       ]
     },
     {
       "symbol": "ASELS",
       "first": {
-        "return_pct": 3.57,
+        "return_pct": 3.38,
         "max_drawdown_pct": -1.21,
         "closed_trades": 6,
         "wins": 4,
@@ -58,17 +58,17 @@
       },
       "first_dates": [
         "2025-04-04",
-        "2026-02-13"
+        "2026-02-16"
       ],
       "second_dates": [
-        "2026-02-16",
-        "2026-12-30"
+        "2026-02-17",
+        "2026-12-31"
       ]
     },
     {
       "symbol": "GARAN",
       "first": {
-        "return_pct": 3.11,
+        "return_pct": 3.14,
         "max_drawdown_pct": -1.43,
         "closed_trades": 5,
         "wins": 3,
@@ -78,22 +78,22 @@
         "blocked_buys": 0
       },
       "second": {
-        "return_pct": -2.62,
-        "max_drawdown_pct": -2.74,
+        "return_pct": -2.56,
+        "max_drawdown_pct": -2.75,
         "closed_trades": 3,
         "wins": 0,
         "losses": 3,
         "avg_win_tl": null,
-        "avg_loss_tl": -873.52,
+        "avg_loss_tl": -852.07,
         "blocked_buys": 14
       },
       "first_dates": [
         "2025-04-04",
-        "2026-02-13"
+        "2026-02-16"
       ],
       "second_dates": [
-        "2026-02-16",
-        "2026-12-30"
+        "2026-02-17",
+        "2026-12-31"
       ]
     }
   ],

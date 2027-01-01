@@ -1,7 +1,9 @@
 {
-  "updated_utc": "2026-12-31T14:15:14.437410+00:00",
-  "status": "ACIK",
-  "reasons": [],
+  "updated_utc": "2027-01-01T08:47:16.654021+00:00",
+  "status": "DURDURULDU",
+  "reasons": [
+    "Portfoy fiyat mutabakatsizligi: 225.75 TL"
+  ],
   "equity": 100826.31,
   "cash": 90883.31,
   "exposure": 9943.0,
