@@ -1,6 +1,8 @@
-name: BIST V6.5 sanal azaltma testi
+name: BIST V7.4 risk entegrasyonu
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 6-16 * * 1-5'
 permissions:
   contents: write
 concurrency:
@@ -15,13 +17,32 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt
-      - run: python scan.py
-      - name: V6.4 azaltma onerisi
-        run: python rebalance_v64.py
-      - name: V6.5 tek sanal test
-        run: python test_reduce_v65.py
-      - name: Risk kontrol
+      - name: Bagimliliklar
+        run: pip install -r requirements.txt
+      - name: Hisse taramasi
+        run: python scan.py
+      - name: V7.3 fiyat ve degerleme denetimi
+        id: valuation
+        run: |
+          python valuation_v73.py
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          d=json.loads(Path('docs/valuation_v73.json').read_text(encoding='utf-8'))
+          allowed=d.get('status')=='ACIK' and d.get('allow_new_paper_buys') is True
+          with open(os.environ['GITHUB_OUTPUT'],'a',encoding='utf-8') as f:
+              f.write('allowed='+('true' if allowed else 'false')+'\n')
+          print('Degerleme kapisi:',allowed,d.get('reasons',[]))
+          PY
+      - name: Risk on kontrol
+        id: risk
+        run: python risk.py
+      - name: Kontrollu sanal portfoy
+        if: steps.valuation.outputs.allowed == 'true' && steps.risk.outputs.allowed == 'true'
+        env:
+          RISK_ALLOWED: 'true'
+        run: python guarded_sim_v63.py
+      - name: Risk son kontrol
         run: python risk.py
       - name: Tarihsel denetim
         run: python audit.py
@@ -29,6 +50,8 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/data.json docs/health.json docs/risk_state.json docs/sim.json docs/paper_state.json docs/audit.json docs/rebalance_v64.json docs/v65_result.json
-          if test -f docs/v65_trades.json; then git add docs/v65_trades.json; fi
-          if ! git diff --cached --quiet; then git commit -m 'V6.5 tek sanal azaltma testi'; git pull --rebase; git push; fi
+          git add docs/data.json docs/valuation_v73.json docs/health.json docs/risk_state.json docs/audit.json
+          for file in docs/sim.json docs/paper_state.json docs/trade_guard.json; do
+            if test -f "$file"; then git add "$file"; fi
+          done
+          if ! git diff --cached --quiet; then git commit -m 'V7.4 risk ve degerleme kapisi'; git pull --rebase; git push; fi
