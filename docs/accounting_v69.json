@@ -1,0 +1,43 @@
+{
+  "updated_utc": "2027-01-01T07:43:46.231557+00:00",
+  "mode": "SADECE RAPOR - BAKIYE DEGISMEZ",
+  "status": "INCELE",
+  "warnings": [
+    "Legacy fee estimates are NOT confirmed; no cash or P/L adjustment performed.",
+    "Check original sim.py and historical commits before backfilling fees."
+  ],
+  "entries": [
+    {
+      "id": "legacy-0",
+      "source": "paper_state",
+      "symbol": "ASELS",
+      "side": "AL",
+      "qty": 27.0,
+      "price": 366.5,
+      "gross_tl": 9895.5,
+      "fee_tl": 9.9,
+      "fee_status": "ESTIMATED_NOT_POSTED",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "V65-ASELS-2-LOT-TEST",
+      "source": "v65_trades",
+      "symbol": "ASELS",
+      "side": "SANAL_SAT",
+      "qty": 2.0,
+      "price": 394.75,
+      "gross_tl": 789.5,
+      "fee_tl": 0.79,
+      "fee_status": "RECORDED",
+      "date": "2026-12-31T14:15:14.397356+00:00"
+    }
+  ],
+  "assumptions": {
+    "fee_rate": 0.001,
+    "legacy_fee_is_estimate": true
+  },
+  "estimated_unrecorded_fees_tl": 9.9,
+  "cash_tl": 90883.31,
+  "equity_tl": 100826.31,
+  "cash_gap_from_v67_tl": -9.9
+}
