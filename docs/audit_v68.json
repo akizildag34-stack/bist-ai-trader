@@ -1,0 +1,59 @@
+{
+  "mode": "SALT OKUNUR - BAKIYE DEGISMEZ",
+  "updated_utc": "2027-01-01T07:34:32.360362+00:00",
+  "status": "INCELE",
+  "warnings": [
+    "Nakit akisi eksik veya baslangic bakiyesi varsayimi yanlis olabilir.",
+    "Toplam kar ile islem bazli kar farkli."
+  ],
+  "evidence": {
+    "starting_cash_assumption_tl": 100000.0,
+    "cash_tl": 90883.31,
+    "equity_tl": 100826.31,
+    "recorded_buy_gross_tl": 9895.5,
+    "recorded_buy_fees_tl": 0.0,
+    "recorded_sell_gross_tl": 789.5,
+    "recorded_sell_fees_tl": 0.79,
+    "cash_expected_from_ledger_tl": 90893.21,
+    "cash_gap_tl": -9.9,
+    "total_pnl_tl": 826.31,
+    "ledger_pnl_tl": 761.96,
+    "pnl_gap_tl": 64.35,
+    "trade_cashflows": [
+      {
+        "id": "paper-0",
+        "symbol": "ASELS",
+        "side": "AL",
+        "gross_tl": 9895.5,
+        "recorded_fee_tl": 0.0,
+        "net_cash_change_tl": -9895.5,
+        "source": "paper_state"
+      },
+      {
+        "id": "V65-ASELS-2-LOT-TEST",
+        "symbol": "ASELS",
+        "side": "SANAL_SAT",
+        "gross_tl": 789.5,
+        "recorded_fee_tl": 0.79,
+        "net_cash_change_tl": 788.71,
+        "source": "v65_trades"
+      }
+    ],
+    "legacy_trade_count": 1,
+    "v65_trade_count": 1,
+    "ledger_reconciled": true
+  },
+  "hypotheses": [
+    {
+      "label": "Kayitsiz alis komisyonu senaryosu (%0,1)",
+      "hypothetical_fee_tl": 9.9,
+      "cash_gap_after_hypothesis_tl": -0.0,
+      "verified": false
+    },
+    {
+      "label": "Eksik tarihsel nakit hareketi veya devir bakiyesi",
+      "verified": false,
+      "note": "GitHub commit gecmisi ve orijinal sim.py hesaplama kurallari incelenmeli."
+    }
+  ]
+}
