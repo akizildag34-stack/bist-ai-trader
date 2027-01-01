@@ -1,0 +1,23 @@
+{
+  "updated_utc": "2027-01-01T08:39:38.514798+00:00",
+  "mode": "SADECE DENETIM - ISLEM YOK",
+  "status": "DURDURULDU",
+  "allow_new_paper_buys": false,
+  "reasons": [
+    "Tarama verisi 3 saatten eski veya zaman damgasi gecersiz",
+    "Portfoy degerleme farki: 74.25 TL"
+  ],
+  "positions": {
+    "ASELS": {
+      "qty": "25",
+      "price_tl": "394.75",
+      "price_date": "2026-12-30",
+      "value_tl": "9868.75"
+    }
+  },
+  "data_age_hours": 18.41,
+  "cash_tl": "90883.31",
+  "legacy_equity_tl": "100826.31",
+  "recalculated_equity_tl": "100752.06",
+  "difference_legacy_minus_new_tl": "74.25"
+}
