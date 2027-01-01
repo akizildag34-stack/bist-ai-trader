@@ -1,0 +1,45 @@
+{
+  "updated_utc": "2027-01-01T07:57:16.208277+00:00",
+  "mode": "SADECE RAPOR - ISLEM YOK",
+  "status": "INCELE",
+  "warnings": [
+    "Muhasebe mutabakati eksik. Varsayimsal komisyonlar bakiyeye islenmedi."
+  ],
+  "transactions": [
+    {
+      "id": "ed60aa599f9fb49eb096",
+      "symbol": "ASELS",
+      "side": "AL",
+      "qty": 27.0,
+      "price": 366.5,
+      "fee_tl": 9.9,
+      "fee_provenance": "ESTIMATE_ONLY",
+      "source": "paper"
+    },
+    {
+      "id": "V65-ASELS-2-LOT-TEST",
+      "symbol": "ASELS",
+      "side": "SANAL_SAT",
+      "qty": 2.0,
+      "price": 394.75,
+      "fee_tl": 0.79,
+      "fee_provenance": "RECORDED",
+      "source": "v65"
+    }
+  ],
+  "checks": {
+    "cash_equals_sim": true,
+    "market_value_reconciles": true,
+    "cash_flow_reconciles": false,
+    "profit_reconciles": false,
+    "all_fees_recorded": false
+  },
+  "initial_capital_tl": 100000.0,
+  "cash_tl": 90883.31,
+  "equity_tl": 100826.31,
+  "realized_pnl_recorded_costs_tl": 55.71,
+  "unrealized_pnl_recorded_costs_tl": 706.25,
+  "estimated_missing_fees_tl": 9.9,
+  "cash_gap_tl": -9.9,
+  "pnl_gap_tl": 64.35
+}
