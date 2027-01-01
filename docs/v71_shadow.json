@@ -1,0 +1,38 @@
+{
+  "updated_utc": "2027-01-01T08:24:14.927734+00:00",
+  "mode": "SHADOW TEST ONLY",
+  "status": "PASS",
+  "sample": {
+    "cash": "99218.78",
+    "positions": {
+      "TEST": {
+        "qty": 8,
+        "cost_tl": "800.80"
+      }
+    },
+    "journal": [
+      {
+        "id": "39657f49492729193a371a7e",
+        "date": "2027-01-01",
+        "symbol": "TEST",
+        "side": "AL",
+        "qty": 10,
+        "price_tl": "100",
+        "gross_tl": "1000.00",
+        "fee_tl": "1.00"
+      },
+      {
+        "id": "fd44c1edc4a592d5bfacb49f",
+        "date": "2027-01-03",
+        "symbol": "TEST",
+        "side": "SAT",
+        "qty": 2,
+        "price_tl": "110",
+        "gross_tl": "220.00",
+        "fee_tl": "0.22"
+      }
+    ],
+    "realized_tl": "19.58"
+  },
+  "note": "Existing sim.py and paper_state.json unchanged"
+}
